@@ -3000,12 +3000,12 @@
     }
   },
   "ddsmac": {
-    "score": 25,
-    "last_evaluated": "2026-10-28T00:50:48.411Z",
+    "score": 30,
+    "last_evaluated": "2026-11-30T17:54:03.360Z",
     "details": {
       "dini": 0,
       "milli": 0,
-      "siyasi": 0.25,
+      "siyasi": 0.3,
       "nefret": 0
     }
   },
