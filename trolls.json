@@ -9641,7 +9641,7 @@
   },
   "agzima gelenler": {
     "score": 20,
-    "last_evaluated": "2026-08-08T14:23:43.742Z",
+    "last_evaluated": "2026-12-02T02:53:14.370Z",
     "details": {
       "dini": 0,
       "milli": 0,
@@ -12536,6 +12536,76 @@
       "dini": 0,
       "milli": 0,
       "siyasi": 0.2,
+      "nefret": 0
+    }
+  },
+  "mirovnas": {
+    "score": 0,
+    "last_evaluated": "2026-12-02T02:52:37.679Z",
+    "details": {
+      "dini": 0,
+      "milli": 0,
+      "siyasi": 0,
+      "nefret": 0
+    }
+  },
+  "salonumuzklimalidir": {
+    "score": 30,
+    "last_evaluated": "2026-12-02T02:52:38.786Z",
+    "details": {
+      "dini": 0,
+      "milli": 0,
+      "siyasi": 0.3,
+      "nefret": 0
+    }
+  },
+  "baltaci raskolnikov pasa": {
+    "score": 30,
+    "last_evaluated": "2026-12-02T02:52:39.816Z",
+    "details": {
+      "dini": 0,
+      "milli": 0.2,
+      "siyasi": 0.3,
+      "nefret": 0
+    }
+  },
+  "tekamacozgurluk": {
+    "score": 0,
+    "last_evaluated": "2026-12-02T02:52:40.941Z",
+    "details": {
+      "dini": 0,
+      "milli": 0,
+      "siyasi": 0,
+      "nefret": 0
+    }
+  },
+  "smartms": {
+    "score": 0,
+    "last_evaluated": "2026-12-02T02:53:13.351Z",
+    "details": {
+      "dini": 0,
+      "milli": 0,
+      "siyasi": 0,
+      "nefret": 0
+    }
+  },
+  "nealakabee": {
+    "score": 0,
+    "last_evaluated": "2026-12-02T02:53:46.747Z",
+    "details": {
+      "dini": 0,
+      "milli": 0,
+      "siyasi": 0,
+      "nefret": 0
+    }
+  },
+  "alain rigault": {
+    "score": 40,
+    "last_evaluated": "2026-12-02T02:53:47.734Z",
+    "details": {
+      "dini": 0,
+      "milli": 0,
+      "siyasi": 0.4,
       "nefret": 0
     }
   }
