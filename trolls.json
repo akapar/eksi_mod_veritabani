@@ -12608,5 +12608,25 @@
       "siyasi": 0.4,
       "nefret": 0
     }
+  },
+  "donkisot35": {
+    "score": 0,
+    "last_evaluated": "2026-12-02T07:25:45.472Z",
+    "details": {
+      "dini": 0,
+      "milli": 0,
+      "siyasi": 0,
+      "nefret": 0
+    }
+  },
+  "ekranda kac sent var": {
+    "score": 0,
+    "last_evaluated": "2026-12-02T07:25:46.053Z",
+    "details": {
+      "dini": 0,
+      "milli": 0,
+      "siyasi": 0,
+      "nefret": 0
+    }
   }
 }
