@@ -1141,7 +1141,7 @@
   },
   "kirmizi rujlu izmarit": {
     "score": 0,
-    "last_evaluated": "2026-07-18T20:07:38.881Z",
+    "last_evaluated": "2026-12-02T02:48:31.442Z",
     "details": {
       "dini": 0,
       "milli": 0,
@@ -1251,7 +1251,7 @@
   },
   "laciverti gecenin": {
     "score": 0,
-    "last_evaluated": "2026-07-18T20:11:58.939Z",
+    "last_evaluated": "2026-12-02T02:49:21.143Z",
     "details": {
       "dini": 0,
       "milli": 0,
@@ -9671,11 +9671,11 @@
   },
   "ramazan kamadan": {
     "score": 20,
-    "last_evaluated": "2026-11-10T10:06:56.992Z",
+    "last_evaluated": "2026-12-02T02:48:28.972Z",
     "details": {
       "dini": 0,
-      "milli": 0.2,
-      "siyasi": 0,
+      "milli": 0,
+      "siyasi": 0.2,
       "nefret": 0
     }
   },
@@ -12467,6 +12467,76 @@
       "milli": 0.1,
       "siyasi": 0.4,
       "nefret": 0.9
+    }
+  },
+  "86 model cabrio haci": {
+    "score": 0,
+    "last_evaluated": "2026-12-02T02:48:29.763Z",
+    "details": {
+      "dini": 0,
+      "milli": 0,
+      "siyasi": 0,
+      "nefret": 0
+    }
+  },
+  "baccent": {
+    "score": 40,
+    "last_evaluated": "2026-12-02T02:48:31.014Z",
+    "details": {
+      "dini": 0,
+      "milli": 0.4,
+      "siyasi": 0.3,
+      "nefret": 0
+    }
+  },
+  "benheyecanimikaybettimayrilalim": {
+    "score": 0,
+    "last_evaluated": "2026-12-02T02:48:31.984Z",
+    "details": {
+      "dini": 0,
+      "milli": 0,
+      "siyasi": 0,
+      "nefret": 0
+    }
+  },
+  "determonist": {
+    "score": 30,
+    "last_evaluated": "2026-12-02T02:48:33.251Z",
+    "details": {
+      "dini": 0,
+      "milli": 0.3,
+      "siyasi": 0,
+      "nefret": 0
+    }
+  },
+  "muhendis beg": {
+    "score": 20,
+    "last_evaluated": "2026-12-02T02:48:34.260Z",
+    "details": {
+      "dini": 0,
+      "milli": 0,
+      "siyasi": 0.2,
+      "nefret": 0
+    }
+  },
+  "ronaldo mu messi mi": {
+    "score": 30,
+    "last_evaluated": "2026-12-02T02:48:40.446Z",
+    "details": {
+      "dini": 0,
+      "milli": 0.2,
+      "siyasi": 0.3,
+      "nefret": 0
+    }
+  },
+  "ilbilge29": {
+    "score": 20,
+    "last_evaluated": "2026-12-02T02:49:22.376Z",
+    "details": {
+      "dini": 0,
+      "milli": 0,
+      "siyasi": 0.2,
+      "nefret": 0
     }
   }
 }
