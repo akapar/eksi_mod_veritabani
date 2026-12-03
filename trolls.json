@@ -8640,12 +8640,12 @@
     }
   },
   "gitsedeyinegelenlerdenim": {
-    "score": 20,
-    "last_evaluated": "2026-07-26T18:30:12.737Z",
+    "score": 50,
+    "last_evaluated": "2026-12-03T09:38:53.190Z",
     "details": {
-      "dini": 0,
-      "milli": 0,
-      "siyasi": 0,
+      "dini": 0.2,
+      "milli": 0.3,
+      "siyasi": 0.5,
       "nefret": 0.2
     }
   },
@@ -12626,6 +12626,16 @@
       "dini": 0,
       "milli": 0,
       "siyasi": 0,
+      "nefret": 0
+    }
+  },
+  "santaisdead": {
+    "score": 30,
+    "last_evaluated": "2026-12-03T09:39:05.334Z",
+    "details": {
+      "dini": 0,
+      "milli": 0,
+      "siyasi": 0.3,
       "nefret": 0
     }
   }
