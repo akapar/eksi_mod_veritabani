@@ -12638,5 +12638,15 @@
       "siyasi": 0.3,
       "nefret": 0
     }
+  },
+  "delivida": {
+    "score": 20,
+    "last_evaluated": "2026-12-04T07:01:57.178Z",
+    "details": {
+      "dini": 0,
+      "milli": 0,
+      "siyasi": 0.2,
+      "nefret": 0
+    }
   }
 }
