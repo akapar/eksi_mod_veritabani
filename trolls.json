@@ -12648,5 +12648,25 @@
       "siyasi": 0.2,
       "nefret": 0
     }
+  },
+  "slayer": {
+    "score": 20,
+    "last_evaluated": "2026-12-05T18:40:17.988Z",
+    "details": {
+      "dini": 0,
+      "milli": 0,
+      "siyasi": 0,
+      "nefret": 0.2
+    }
+  },
+  "acilin ben jinekologum": {
+    "score": 0,
+    "last_evaluated": "2026-12-05T18:40:18.593Z",
+    "details": {
+      "dini": 0,
+      "milli": 0,
+      "siyasi": 0,
+      "nefret": 0
+    }
   }
 }
