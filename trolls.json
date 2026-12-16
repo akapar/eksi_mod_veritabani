@@ -12610,12 +12610,12 @@
     }
   },
   "donkisot35": {
-    "score": 0,
-    "last_evaluated": "2026-12-02T07:25:45.472Z",
+    "score": 10,
+    "last_evaluated": "2026-12-16T18:33:09.948Z",
     "details": {
       "dini": 0,
       "milli": 0,
-      "siyasi": 0,
+      "siyasi": 0.1,
       "nefret": 0
     }
   },
@@ -12677,6 +12677,26 @@
       "milli": 0.1,
       "siyasi": 0,
       "nefret": 0.5
+    }
+  },
+  "dust2muhtari": {
+    "score": 25,
+    "last_evaluated": "2026-12-16T18:32:58.212Z",
+    "details": {
+      "dini": 0,
+      "milli": 0.15,
+      "siyasi": 0.25,
+      "nefret": 0
+    }
+  },
+  "hippiatr": {
+    "score": 0,
+    "last_evaluated": "2026-12-16T18:33:10.799Z",
+    "details": {
+      "dini": 0,
+      "milli": 0,
+      "siyasi": 0,
+      "nefret": 0
     }
   }
 }
