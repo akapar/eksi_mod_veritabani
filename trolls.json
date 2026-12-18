@@ -6141,7 +6141,7 @@
   },
   "mguzun": {
     "score": 0,
-    "last_evaluated": "2026-07-23T12:12:52.719Z",
+    "last_evaluated": "2026-12-18T20:14:54.418Z",
     "details": {
       "dini": 0,
       "milli": 0,
@@ -12696,6 +12696,36 @@
       "dini": 0,
       "milli": 0,
       "siyasi": 0,
+      "nefret": 0
+    }
+  },
+  "regards": {
+    "score": 30,
+    "last_evaluated": "2026-12-18T20:14:22.001Z",
+    "details": {
+      "dini": 0.3,
+      "milli": 0.1,
+      "siyasi": 0.2,
+      "nefret": 0
+    }
+  },
+  "non trad fella": {
+    "score": 0,
+    "last_evaluated": "2026-12-18T20:15:27.105Z",
+    "details": {
+      "dini": 0,
+      "milli": 0,
+      "siyasi": 0,
+      "nefret": 0
+    }
+  },
+  "zinzinzibidi": {
+    "score": 20,
+    "last_evaluated": "2026-12-18T20:15:28.101Z",
+    "details": {
+      "dini": 0,
+      "milli": 0,
+      "siyasi": 0.2,
       "nefret": 0
     }
   }
