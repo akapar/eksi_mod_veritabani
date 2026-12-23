@@ -12728,5 +12728,15 @@
       "siyasi": 0.2,
       "nefret": 0
     }
+  },
+  "bomberman45": {
+    "score": 10,
+    "last_evaluated": "2026-12-23T16:57:26.333Z",
+    "details": {
+      "dini": 0,
+      "milli": 0,
+      "siyasi": 0.1,
+      "nefret": 0
+    }
   }
 }
