@@ -9670,13 +9670,13 @@
     }
   },
   "ramazan kamadan": {
-    "score": 20,
-    "last_evaluated": "2026-12-02T02:48:28.972Z",
+    "score": 40,
+    "last_evaluated": "2026-12-24T12:59:16.003Z",
     "details": {
       "dini": 0,
-      "milli": 0,
-      "siyasi": 0.2,
-      "nefret": 0
+      "milli": 0.4,
+      "siyasi": 0.3,
+      "nefret": 0.3
     }
   },
   "owencan": {
