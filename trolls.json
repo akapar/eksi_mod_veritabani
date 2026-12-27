@@ -12738,5 +12738,15 @@
       "siyasi": 0.1,
       "nefret": 0
     }
+  },
+  "kdurgun": {
+    "score": 50,
+    "last_evaluated": "2026-12-27T15:09:42.550Z",
+    "details": {
+      "dini": 0,
+      "milli": 0,
+      "siyasi": 0.3,
+      "nefret": 0.5
+    }
   }
 }
